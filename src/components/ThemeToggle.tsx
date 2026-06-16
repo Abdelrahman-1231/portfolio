@@ -1,0 +1,29 @@
+// زر تبديل الوضع الليلي/النهاري
+"use client";
+
+import { useTheme } from "next-themes";
+import { useEffect, useState } from "react";
+import { IconSun, IconMoon } from "./Icons";
+
+export default function ThemeToggle() {
+  const { theme, setTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => setMounted(true), []);
+
+  if (!mounted) return <div className="w-9 h-9" />;
+
+  return (
+    <button
+      onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+      className="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+      aria-label="Toggle theme"
+    >
+      {theme === "dark" ? (
+        <IconSun className="w-5 h-5 text-yellow-400" />
+      ) : (
+        <IconMoon className="w-5 h-5 text-slate-700" />
+      )}
+    </button>
+  );
+}

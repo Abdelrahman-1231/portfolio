@@ -1,0 +1,166 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "resume": "Resume",
+    "certificates": "Certificates",
+    "contact": "Contact"
+  },
+  "home": {
+    "name": "Abdelrahman Mohy El Dein",
+    "title": "Electronics and Communications Engineer",
+    "description": "Knowledge and success in it are a gift from God; if God wills to bestow it, there is no obstacle or barrier to His giving.",
+    "summary": "A recent graduate in Electronics and Communications Engineering with practical experience in electrical and electronics fields, and a specific focus on programming and installation. I have knowledge in networking and AI systems and am seeking to provide innovative solutions and achieve distinctive results in a dynamic work environment.",
+    "cta": "Learn More About Me"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "A glimpse into my professional journey",
+    "description": "A recent graduate in Electronics and Communications Engineering with diverse practical experience spanning from electrical work to programming and artificial intelligence.",
+    "imageAlt": "My profile picture"
+  },
+  "resume": {
+    "title": "Resume",
+    "download": "Download Resume PDF",
+    "summaryTitle": "Professional Summary",
+    "experienceTitle": "Work Experience",
+    "educationTitle": "Education",
+    "projectTitle": "Academic Projects",
+    "skillsTitle": "Skills",
+    "languagesTitle": "Languages",
+    "contactTitle": "Contact Information",
+    "contact": {
+      "phone": "01097501497",
+      "whatsapp": "https://wa.me/201097501497",
+      "email": "abdelrahmanmohyeldein36@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/abdelrahman-mohyeldein",
+      "location": "Luxor, Egypt"
+    },
+    "summary": "A recent graduate in Electronics and Communications Engineering with practical experience in electrical and electronics fields, with a specific focus on programming and installation. I have knowledge in networking and AI systems and am seeking to provide innovative solutions and achieve distinctive results in a dynamic work environment.",
+    "experience": [
+      {
+        "title": "Software Development & AI",
+        "period": "2024 - Present",
+        "points": [
+          "Building applications and websites using modern technologies",
+          "Integrating AI into software solutions",
+          "Projects combining programming and electrical systems"
+        ]
+      },
+      {
+        "title": "Technical & Programming Engineer",
+        "company": "Tyba Smart",
+        "period": "June 2023 – January 2024",
+        "points": [
+          "Provided technical support and programming services",
+          "Assisted in managing surveillance camera system projects"
+        ]
+      },
+      {
+        "title": "Camera Installer Technician",
+        "period": "2023",
+        "points": [
+          "Installation and wiring of surveillance cameras"
+        ]
+      },
+      {
+        "title": "Power Electrical Technician",
+        "period": "May 2018 – January 2023",
+        "points": [
+          "Responsible for electrical installation works"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Electronics and Communications Engineering",
+        "institution": "Faculty of Engineering",
+        "year": "2024"
+      }
+    ],
+    "certificatesTitle": "Training & Certificates",
+    "certificates": [
+      {
+        "name": "CCNA (Cisco Certified Network Associate)",
+        "institution": "Creativa",
+        "year": "2024",
+        "image": "/images/certificates/ccna.jpg"
+      },
+      {
+        "name": "NTI (National Telecommunication Institute)",
+        "institution": "National Telecommunication Institute",
+        "year": "2024",
+        "image": "/images/certificates/nti.jpg"
+      },
+      {
+        "name": "CCRV",
+        "institution": "Speed4trading & Security Systems",
+        "year": "2024",
+        "image": "/images/certificates/ccrv.jpg"
+      },
+      {
+        "name": "High School Diploma (General Secondary)",
+        "institution": "Ministry of Education",
+        "year": "2018",
+        "image": "/images/certificates/high-school.jpg"
+      },
+      {
+        "name": "Technical Industrial Institute (Electrical)",
+        "institution": "Ministry of Higher Education",
+        "year": "2021",
+        "image": "/images/certificates/technical-institute.jpg"
+      }
+    ],
+    "project": {
+      "name": "Graduation Project: Smart Antenna",
+      "description": "A project aimed at conserving lost power from the antenna and providing smart distribution to users, integrating programming, networking, and artificial intelligence.",
+      "role": "Responsible for the programming and installation parts of the project.",
+      "technologies": ["MATLAB", "Arduino"]
+    },
+    "skills": [
+      { "category": "Programming & AI", "items": ["Software Development", "Artificial Intelligence", "MATLAB", "Arduino"] },
+      { "category": "Electrical", "items": ["Power Electrical", "Installations", "Maintenance"] },
+      { "category": "Networking", "items": ["Networks", "CCTV", "Security Systems", "CCNA"] }
+    ],
+    "languages": [
+      { "name": "Arabic", "level": "Native" },
+      { "name": "English", "level": "Advanced" }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Some projects I have worked on",
+    "viewProject": "View Project",
+    "noImage": "No image available",
+    "items": [
+      {
+        "title": "Graduation Project: Smart Antenna",
+        "description": "A project aimed at conserving lost power from the antenna and providing smart distribution to users using MATLAB and Arduino.",
+        "tags": ["MATLAB", "Arduino", "AI"],
+        "type": "image"
+      }
+    ]
+  },
+  "certificates": {
+    "title": "Certificates",
+    "subtitle": "Certificates and training courses"
+  },
+  "contact": {
+    "title": "Contact Me",
+    "subtitle": "I would love to hear from you",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send",
+      "sending": "Sending..."
+    },
+    "whatsapp": "Contact me on WhatsApp",
+    "info": "Contact Information"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "tagline": "Electronics and Communications Engineer | Programming | AI"
+  }
+}

@@ -1,0 +1,44 @@
+/* تحميل خطوط جوجل للعربية (Cairo) والإنجليزية (Inter) */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* تفعيل Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* القاعدة الأساسية للتنسيق العام */
+@layer base {
+  * {
+    @apply border-slate-200 dark:border-slate-700;
+  }
+
+  /* تنسيق الجسم - يدعم الوضع النهاري والليلي */
+  body {
+    @apply bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-50 transition-colors duration-300;
+  }
+
+  /* تمرير سلس للصفحة */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* استخدام خط Cairo عند الاتجاه من اليمين لليسار (العربية) */
+  html[dir="rtl"] {
+    font-family: 'Cairo', sans-serif;
+  }
+
+  /* استخدام خط Inter عند الاتجاه من اليسار لليمين (الإنجليزية) */
+  html[dir="ltr"] {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* فئات مساعدة للاتجاه */
+@layer utilities {
+  .dir-ltr {
+    direction: ltr;
+  }
+  .dir-rtl {
+    direction: rtl;
+  }
+}
